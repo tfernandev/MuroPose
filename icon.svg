@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#2f7fe6"/>
+  <rect y="372" width="512" height="140" rx="0" fill="#1a5bb8"/>
+  <path d="M0 420 Q64 396 128 420 T256 420 T384 420 T512 420 V512 H0 Z" fill="#7fd3ff" opacity="0.55"/>
+  <rect x="76" y="70" width="360" height="330" rx="22" fill="#ff4f7b"/>
+  <!-- agujero con forma de muñeco (brazos en codo, piernas abiertas) -->
+  <g fill="#2f7fe6" stroke="#2f7fe6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="256" cy="132" r="30"/>
+    <path d="M256 172 V290" stroke-width="62"/>
+    <path d="M226 190 H170 V122 M286 190 H342 V122" stroke-width="28" fill="none"/>
+    <path d="M240 290 L206 400 M272 290 L306 400" stroke-width="32" fill="none"/>
+  </g>
+  <circle cx="256" cy="132" r="30" fill="#f0a35c"/>
+  <path d="M256 174 V286" stroke="#f0a35c" stroke-width="46" stroke-linecap="round"/>
+  <path d="M232 192 H174 V128 M280 192 H338 V128" stroke="#f0a35c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M244 290 L212 398 M268 290 L300 398" stroke="#f0a35c" stroke-width="20" stroke-linecap="round" fill="none"/>
+</svg>
